@@ -17,36 +17,12 @@
 </p>
 
 <p align="center">
-  <a href="https://varsha-jeyaraj.github.io/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=githubpages&logoColor=39d353&labelColor=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Portfolio-f6f8fa?style=for-the-badge&logo=githubpages&logoColor=1a7f37&labelColor=f6f8fa" />
-    <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=githubpages&logoColor=39d353&labelColor=0d1117" />
-  </picture></a>
-  <a href="https://linkedin.com/in/varsha-jeyarajalingam"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=39d353&labelColor=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LinkedIn-f6f8fa?style=for-the-badge&logo=linkedin&logoColor=1a7f37&labelColor=f6f8fa" />
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=39d353&labelColor=0d1117" />
-  </picture></a>
-  <a href="https://medium.com/@varshajeyaraj"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Medium-0d1117?style=for-the-badge&logo=medium&logoColor=39d353&labelColor=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Medium-f6f8fa?style=for-the-badge&logo=medium&logoColor=1a7f37&labelColor=f6f8fa" />
-    <img alt="Medium" src="https://img.shields.io/badge/Medium-0d1117?style=for-the-badge&logo=medium&logoColor=39d353&labelColor=0d1117" />
-  </picture></a>
-  <a href="mailto:varshajeyaraj@gmail.com"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=39d353&labelColor=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Email-f6f8fa?style=for-the-badge&logo=gmail&logoColor=1a7f37&labelColor=f6f8fa" />
-    <img alt="Email" src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=39d353&labelColor=0d1117" />
-  </picture></a>
-  <a href="https://scholar.google.com/scholar?q=Varsha+Jeyarajalingam"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Scholar-0d1117?style=for-the-badge&logo=googlescholar&logoColor=39d353&labelColor=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Scholar-f6f8fa?style=for-the-badge&logo=googlescholar&logoColor=1a7f37&labelColor=f6f8fa" />
-    <img alt="Scholar" src="https://img.shields.io/badge/Scholar-0d1117?style=for-the-badge&logo=googlescholar&logoColor=39d353&labelColor=0d1117" />
-  </picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/globe.svg?color=%2339d353&height=16" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/lucide/globe.svg?color=%231a7f37&height=16" /><img src="https://api.iconify.design/lucide/globe.svg?color=%2339d353&height=16" width="16" height="16" alt="" /></picture>&nbsp;<a href="https://varsha-jeyaraj.github.io/"><b>Portfolio</b></a> &nbsp;&nbsp;·&nbsp;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/user-round.svg?color=%2339d353&height=16" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/lucide/user-round.svg?color=%231a7f37&height=16" /><img src="https://api.iconify.design/lucide/user-round.svg?color=%2339d353&height=16" width="16" height="16" alt="" /></picture>&nbsp;<a href="https://linkedin.com/in/varsha-jeyarajalingam"><b>LinkedIn</b></a> &nbsp;&nbsp;·&nbsp;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/pen-line.svg?color=%2339d353&height=16" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/lucide/pen-line.svg?color=%231a7f37&height=16" /><img src="https://api.iconify.design/lucide/pen-line.svg?color=%2339d353&height=16" width="16" height="16" alt="" /></picture>&nbsp;<a href="https://medium.com/@varshajeyaraj"><b>Medium</b></a> &nbsp;&nbsp;·&nbsp;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/mail.svg?color=%2339d353&height=16" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/lucide/mail.svg?color=%231a7f37&height=16" /><img src="https://api.iconify.design/lucide/mail.svg?color=%2339d353&height=16" width="16" height="16" alt="" /></picture>&nbsp;<a href="mailto:varshajeyaraj@gmail.com"><b>Email</b></a> &nbsp;&nbsp;·&nbsp;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/graduation-cap.svg?color=%2339d353&height=16" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/lucide/graduation-cap.svg?color=%231a7f37&height=16" /><img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%2339d353&height=16" width="16" height="16" alt="" /></picture>&nbsp;<a href="https://scholar.google.com/scholar?q=Varsha+Jeyarajalingam"><b>Scholar</b></a>
 </p>
 
 ---
 
-### `$ whoami`
+### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/terminal.svg?color=%2339d353&height=20" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/lucide/terminal.svg?color=%231a7f37&height=20" /><img src="https://api.iconify.design/lucide/terminal.svg?color=%2339d353&height=20" width="20" height="20" alt="" /></picture>&nbsp; `$ whoami`
 
 Final-year Computer Science undergraduate at the **University of Jaffna** who has completed a **Software Engineering (Agentic AI) internship at WSO2**. I build agentic AI workflows, LLM-powered applications and RAG systems, and research NLP for low-resource languages like **Tamil**. Founder of **[NeuroMath.io](https://neuromath.io)** and a **SLASSCOM National Ingenuity Awards 2026** winner.
 
@@ -64,7 +40,7 @@ Final-year Computer Science undergraduate at the **University of Jaffna** who ha
 
 ---
 
-### `$ tail -f agent_trace.log`
+### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/scroll-text.svg?color=%2339d353&height=20" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/lucide/scroll-text.svg?color=%231a7f37&height=20" /><img src="https://api.iconify.design/lucide/scroll-text.svg?color=%2339d353&height=20" width="20" height="20" alt="" /></picture>&nbsp; `$ tail -f agent_trace.log`
 
 ```diff
 + ↓ varsha → engineer      automate Open Banking compliance testing
@@ -82,25 +58,25 @@ Final-year Computer Science undergraduate at the **University of Jaffna** who ha
 
 ---
 
-### `$ git log --experience`
+### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/briefcase.svg?color=%2339d353&height=20" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/lucide/briefcase.svg?color=%231a7f37&height=20" /><img src="https://api.iconify.design/lucide/briefcase.svg?color=%2339d353&height=20" width="20" height="20" alt="" /></picture>&nbsp; `$ git log --experience`
 
 | Role | Where | When |
 |:--|:--|:--|
-| <img src="https://www.google.com/s2/favicons?domain=neuromath.io&sz=64" width="16" height="16" alt="" /> **Founder** | [NeuroMath.io](https://neuromath.io) | Aug 2026 – Present |
-| <img src="https://www.google.com/s2/favicons?domain=wso2.com&sz=64" width="16" height="16" alt="" /> **Software Engineering Intern (Agentic AI)** | WSO2 | May 2026 – Nov 2026 |
-| <img src="https://www.google.com/s2/favicons?domain=jfn.ac.lk&sz=64" width="16" height="16" alt="" /> **Smart Devices & IoT Practical Assistant** (Part-Time) | Dept. of Computer Science, University of Jaffna | Feb 2026 – May 2026 |
+| **Founder** | [NeuroMath.io](https://neuromath.io) | Aug 2026 – Present |
+| **Software Engineering Intern (Agentic AI)** | WSO2 | May 2026 – Nov 2026 |
+| **Smart Devices & IoT Practical Assistant** (Part-Time) | Dept. of Computer Science, University of Jaffna | Feb 2026 – May 2026 |
 | **Online Math Tutor** (Part-Time) | Third Space Global | Feb 2024 – Jul 2025 |
 | **Online Math Tutor** (Part-Time) | Global EdTech Company | Jan 2022 – Jun 2023 |
 
 ---
 
-### `$ ls ./projects`
+### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/folder-git-2.svg?color=%2339d353&height=20" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/lucide/folder-git-2.svg?color=%231a7f37&height=20" /><img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%2339d353&height=20" width="20" height="20" alt="" /></picture>&nbsp; `$ ls ./projects`
 
-<img src="https://www.google.com/s2/favicons?domain=wso2.com&sz=64" width="16" height="16" alt="" /> **Open Banking Compliance Agentic Workflow — Test Suite Agent** · *WSO2 Internship Project*<br>
+**Open Banking Compliance Agentic Workflow — Test Suite Agent** · *WSO2 Internship Project*<br>
 Contributed to a region-agnostic agentic workflow for Open Banking compliance. Built the Test Suite Agent, which generates tests from extracted requirements and runs them automatically.<br>
 `Python` `Claude Agent SDK` `LangGraph` `LangChain` `RAG` `ChromaDB` `Docker`
 
-<img src="https://www.google.com/s2/favicons?domain=neuromath.io&sz=64" width="16" height="16" alt="" /> **[NeuroMath.io](https://neuromath.io) — AI-powered Math Learning Platform** · *Founder • SLASSCOM Award*<br>
+**[NeuroMath.io](https://neuromath.io) — AI-powered Math Learning Platform** · *Founder • SLASSCOM Award*<br>
 Personalised mathematics learning with curriculum-aware backtracking that finds weak areas and strengthens them through the right lessons.<br>
 `Python` `Open-source LLM` `RAG` `LangChain` `ChromaDB` `PostgreSQL`
 
@@ -122,126 +98,68 @@ Streamlined payments for academics who set, moderate and mark exam papers and co
 
 ---
 
-### `$ cat research.bib`
+### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/book-open.svg?color=%2339d353&height=20" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/lucide/book-open.svg?color=%231a7f37&height=20" /><img src="https://api.iconify.design/lucide/book-open.svg?color=%2339d353&height=20" width="20" height="20" alt="" /></picture>&nbsp; `$ cat research.bib`
 
-- <img src="https://www.google.com/s2/favicons?domain=aclanthology.org&sz=64" width="16" height="16" alt="" /> **[Evaluating Linguistic Knowledge of LLMs in Tamil: The ILAKKANAM Benchmark](https://aclanthology.org/2026.chipsal-1.17/)** — *CHiPSAL 2026 @ LREC 2026* · Published
+- **[Evaluating Linguistic Knowledge of LLMs in Tamil: The ILAKKANAM Benchmark](https://aclanthology.org/2026.chipsal-1.17/)** — *CHiPSAL 2026 @ LREC 2026* · Published
 - **Perplexity-based Evaluation of Open-Source LLM Adaptation for Tamil** — *SL-SWCS 2025* · Oral Presentation
-- <img src="https://www.google.com/s2/favicons?domain=arxiv.org&sz=64" width="16" height="16" alt="" /> **[Global PIQA: Physical Commonsense Reasoning Across 100+ Languages](https://arxiv.org/abs/2510.24081)** — *arXiv 2025* · Contributor (Tamil dataset)
-- <img src="https://www.google.com/s2/favicons?domain=jfn.ac.lk&sz=64" width="16" height="16" alt="" /> **Linguistically-Aware Small Language Model for Tamil** — final-year research, poster at CHiPSAL Symposium (Jul 2026)
+- **[Global PIQA: Physical Commonsense Reasoning Across 100+ Languages](https://arxiv.org/abs/2510.24081)** — *arXiv 2025* · Contributor (Tamil dataset)
+- **Linguistically-Aware Small Language Model for Tamil** — final-year research, poster at CHiPSAL Symposium (Jul 2026)
 
 ---
 
-### `$ ls ./tech-stack`
+### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/layers.svg?color=%2339d353&height=20" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/lucide/layers.svg?color=%231a7f37&height=20" /><img src="https://api.iconify.design/lucide/layers.svg?color=%2339d353&height=20" width="20" height="20" alt="" /></picture>&nbsp; `$ ls ./tech-stack`
 
-**Languages**<br>
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,java,js,cpp,php,matlab,perl&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,java,js,cpp,php,matlab,perl&theme=light" />
-    <img alt="python,java,js,cpp,php,matlab,perl" src="https://skillicons.dev/icons?i=python,java,js,cpp,php,matlab,perl&theme=dark" />
-  </picture>
-
-**AI & LLM Development**<br>
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logo=langchain&logoColor=39d353&labelColor=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LangChain-f6f8fa?style=for-the-badge&logo=langchain&logoColor=1a7f37&labelColor=f6f8fa" />
-    <img alt="LangChain" src="https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logo=langchain&logoColor=39d353&labelColor=0d1117" />
-  </picture>
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LangGraph-0d1117?style=for-the-badge&logo=langchain&logoColor=39d353&labelColor=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LangGraph-f6f8fa?style=for-the-badge&logo=langchain&logoColor=1a7f37&labelColor=f6f8fa" />
-    <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-0d1117?style=for-the-badge&logo=langchain&logoColor=39d353&labelColor=0d1117" />
-  </picture>
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Claude_Agent_SDK-0d1117?style=for-the-badge&logo=anthropic&logoColor=39d353&labelColor=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Claude_Agent_SDK-f6f8fa?style=for-the-badge&logo=anthropic&logoColor=1a7f37&labelColor=f6f8fa" />
-    <img alt="Claude_Agent_SDK" src="https://img.shields.io/badge/Claude_Agent_SDK-0d1117?style=for-the-badge&logo=anthropic&logoColor=39d353&labelColor=0d1117" />
-  </picture>
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/RAG-0d1117?style=for-the-badge&logoColor=39d353&labelColor=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/RAG-f6f8fa?style=for-the-badge&logoColor=1a7f37&labelColor=f6f8fa" />
-    <img alt="RAG" src="https://img.shields.io/badge/RAG-0d1117?style=for-the-badge&logoColor=39d353&labelColor=0d1117" />
-  </picture>
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Agentic_Workflows-0d1117?style=for-the-badge&logoColor=39d353&labelColor=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Agentic_Workflows-f6f8fa?style=for-the-badge&logoColor=1a7f37&labelColor=f6f8fa" />
-    <img alt="Agentic_Workflows" src="https://img.shields.io/badge/Agentic_Workflows-0d1117?style=for-the-badge&logoColor=39d353&labelColor=0d1117" />
-  </picture>
-
-**Web**<br>
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,react,nodejs,express,tailwind&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,react,nodejs,express,tailwind&theme=light" />
-    <img alt="html,css,react,nodejs,express,tailwind" src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,tailwind&theme=dark" />
-  </picture>
-
-**Databases**<br>
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,sqlite,mongodb&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,sqlite,mongodb&theme=light" />
-    <img alt="postgres,sqlite,mongodb" src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb&theme=dark" />
-  </picture>
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/MariaDB-0d1117?style=for-the-badge&logo=mariadb&logoColor=39d353&labelColor=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/MariaDB-f6f8fa?style=for-the-badge&logo=mariadb&logoColor=1a7f37&labelColor=f6f8fa" />
-    <img alt="MariaDB" src="https://img.shields.io/badge/MariaDB-0d1117?style=for-the-badge&logo=mariadb&logoColor=39d353&labelColor=0d1117" />
-  </picture>
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/ChromaDB_(Vector)-0d1117?style=for-the-badge&logoColor=39d353&labelColor=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/ChromaDB_(Vector)-f6f8fa?style=for-the-badge&logoColor=1a7f37&labelColor=f6f8fa" />
-    <img alt="ChromaDB_(Vector)" src="https://img.shields.io/badge/ChromaDB_(Vector)-0d1117?style=for-the-badge&logoColor=39d353&labelColor=0d1117" />
-  </picture>
-
-**Tools**<br>
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,linux,docker,vscode&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,linux,docker,vscode&theme=light" />
-    <img alt="git,linux,docker,vscode" src="https://skillicons.dev/icons?i=git,linux,docker,vscode&theme=dark" />
-  </picture>
-
+| | |
+|:--|:--|
+| **Languages** | `Python` `Java` `JavaScript` `C++` `PHP` `MATLAB` `Perl` |
+| **AI & LLM** | `LangChain` `LangGraph` `Claude Agent SDK` `RAG` `Agentic Workflows` |
+| **Web** | `HTML5` `CSS` `React` `Node.js (Express)` `Tailwind CSS` |
+| **Databases** | `PostgreSQL` `MariaDB` `SQLite` `MongoDB` `ChromaDB (Vector)` |
+| **Tools** | `Git` `Linux` `Docker` `Visual Studio Code` |
 ---
 
-### `$ grep -r "award" ./achievements`
+### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/trophy.svg?color=%2339d353&height=20" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/lucide/trophy.svg?color=%231a7f37&height=20" /><img src="https://api.iconify.design/lucide/trophy.svg?color=%2339d353&height=20" width="20" height="20" alt="" /></picture>&nbsp; `$ grep -r "award" ./achievements`
 
-- <img src="https://www.google.com/s2/favicons?domain=slasscom.lk&sz=64" width="16" height="16" alt="" /> **Best Innovative Product in EdTech (Provincial)** — SLASSCOM National Ingenuity Awards 2026 · NeuroMath.io
-- <img src="https://www.google.com/s2/favicons?domain=cursor.com&sz=64" width="16" height="16" alt="" /> **Third Place (Team), FinTech Track** — Cursor Buildathon 2026
-- <img src="https://www.google.com/s2/favicons?domain=iciit.iit.ac.lk&sz=64" width="16" height="16" alt="" /> **Best Team, Tamil LLM Category** — iCIIT Conclave 2025 (Shared Task 3.0)
+- **Best Innovative Product in EdTech (Provincial)** — SLASSCOM National Ingenuity Awards 2026 · NeuroMath.io
+- **Third Place (Team), FinTech Track** — Cursor Buildathon 2026
+- **Best Team, Tamil LLM Category** — iCIIT Conclave 2025 (Shared Task 3.0)
 - **1st Runner-up, Codestorm AI** — YGC Innovation Festival 2025
-- <img src="https://www.google.com/s2/favicons?domain=ieee.org&sz=64" width="16" height="16" alt="" /> **Platinum Darrel Chong Activity Award** — IEEE SAC Awards 2025
-- <img src="https://www.google.com/s2/favicons?domain=ieee.org&sz=64" width="16" height="16" alt="" /> **Outstanding Student Branch Affinity Group** — IEEE Region 10 Awards 2025
-- <img src="https://www.google.com/s2/favicons?domain=jfn.ac.lk&sz=64" width="16" height="16" alt="" /> **Dean's List** — University of Jaffna, Year 1 & Year 3
+- **Platinum Darrel Chong Activity Award** — IEEE SAC Awards 2025
+- **Outstanding Student Branch Affinity Group** — IEEE Region 10 Awards 2025
+- **Dean's List** — University of Jaffna, Year 1 & Year 3
 
 <details>
-<summary><b>Certifications</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/award.svg?color=%2339d353&height=16" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/lucide/award.svg?color=%231a7f37&height=16" /><img src="https://api.iconify.design/lucide/award.svg?color=%2339d353&height=16" width="16" height="16" alt="" /></picture>&nbsp;<b>Certifications</b></summary>
 <br>
 
-- <img src="https://www.google.com/s2/favicons?domain=wso2.com&sz=64" width="16" height="16" alt="" /> AI Gateway: Foundations — WSO2 (Nov 2026)
-- <img src="https://www.google.com/s2/favicons?domain=wso2.com&sz=64" width="16" height="16" alt="" /> Agent Control & Management: Foundations — WSO2 (Oct 2026)
-- <img src="https://www.google.com/s2/favicons?domain=datacamp.com&sz=64" width="16" height="16" alt="" /> Associate AI Engineer for Developers — DataCamp (Aug 2026)
-- <img src="https://www.google.com/s2/favicons?domain=anthropic.com&sz=64" width="16" height="16" alt="" /> Claude 101 — Anthropic (Aug 2026)
-- <img src="https://www.google.com/s2/favicons?domain=nvidia.com&sz=64" width="16" height="16" alt="" /> Fundamentals of (GPU) Accelerated Data Science — NVIDIA (Dec 2025)
-- <img src="https://www.google.com/s2/favicons?domain=sjp.ac.lk&sz=64" width="16" height="16" alt="" /> Power BI Workshop Series — Data Bank Management Academy, USJ (Jul 2022)
-- <img src="https://www.google.com/s2/favicons?domain=simplilearn.com&sz=64" width="16" height="16" alt="" /> Python for Beginners — SkillUp (Simplilearn) (Jan 2022)
-- <img src="https://www.google.com/s2/favicons?domain=datacamp.com&sz=64" width="16" height="16" alt="" /> Introduction to Python — DataCamp (Nov 2021)
-- <img src="https://www.google.com/s2/favicons?domain=datacamp.com&sz=64" width="16" height="16" alt="" /> Data Science for Everyone — DataCamp (Nov 2021)
+- AI Gateway: Foundations — WSO2 (Nov 2026)
+- Agent Control & Management: Foundations — WSO2 (Oct 2026)
+- Associate AI Engineer for Developers — DataCamp (Aug 2026)
+- Claude 101 — Anthropic (Aug 2026)
+- Fundamentals of (GPU) Accelerated Data Science — NVIDIA (Dec 2025)
+- Power BI Workshop Series — Data Bank Management Academy, USJ (Jul 2022)
+- Python for Beginners — SkillUp (Simplilearn) (Jan 2022)
+- Introduction to Python — DataCamp (Nov 2021)
+- Data Science for Everyone — DataCamp (Nov 2021)
 
 </details>
 
 <details>
-<summary><b>Leadership & Volunteering</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/users.svg?color=%2339d353&height=16" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/lucide/users.svg?color=%231a7f37&height=16" /><img src="https://api.iconify.design/lucide/users.svg?color=%2339d353&height=16" width="16" height="16" alt="" /></picture>&nbsp;<b>Leadership & Volunteering</b></summary>
 <br>
 
-- <img src="https://www.google.com/s2/favicons?domain=pytorch.org&sz=64" width="16" height="16" alt="" /> **Contributor** — PyTorch Sri Lanka Community (Dec 2025 – Jun 2026)
-- <img src="https://www.google.com/s2/favicons?domain=slasscom.lk&sz=64" width="16" height="16" alt="" /> **University Ambassador** — SLASSCOM Women Technopreneurs Forum (Jun 2025 – Jun 2026)
-- <img src="https://www.google.com/s2/favicons?domain=ieee.org&sz=64" width="16" height="16" alt="" /> **Content Writer** — IEEE Sri Lanka Section Editorial Committee (Jul 2025 – Jan 2026)
-- <img src="https://www.google.com/s2/favicons?domain=ieee.org&sz=64" width="16" height="16" alt="" /> **Chairperson** — IEEE WIE Student Branch Affinity Group, University of Jaffna (Jan 2024 – Feb 2025) · secured the IEEE R10 WIE DEI Grant 2024
-- <img src="https://www.google.com/s2/favicons?domain=jfn.ac.lk&sz=64" width="16" height="16" alt="" /> **Vice President** — Computer Society, University of Jaffna (Jan 2024 – Feb 2025)
-- <img src="https://www.google.com/s2/favicons?domain=ieee.org&sz=64" width="16" height="16" alt="" /> **Secretary & Editorial Team Lead** — IEEE Student Branch, University of Jaffna (Jan 2023 – Jan 2024)
+- **Contributor** — PyTorch Sri Lanka Community (Dec 2025 – Jun 2026)
+- **University Ambassador** — SLASSCOM Women Technopreneurs Forum (Jun 2025 – Jun 2026)
+- **Content Writer** — IEEE Sri Lanka Section Editorial Committee (Jul 2025 – Jan 2026)
+- **Chairperson** — IEEE WIE Student Branch Affinity Group, University of Jaffna (Jan 2024 – Feb 2025) · secured the IEEE R10 WIE DEI Grant 2024
+- **Vice President** — Computer Society, University of Jaffna (Jan 2024 – Feb 2025)
+- **Secretary & Editorial Team Lead** — IEEE Student Branch, University of Jaffna (Jan 2023 – Jan 2024)
 
 </details>
 
 ---
 
-### `$ git log --stats`
+### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/activity.svg?color=%2339d353&height=20" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/lucide/activity.svg?color=%231a7f37&height=20" /><img src="https://api.iconify.design/lucide/activity.svg?color=%2339d353&height=20" width="20" height="20" alt="" /></picture>&nbsp; `$ git log --stats`
 
 <p align="center">
   <picture>
@@ -274,7 +192,7 @@ Streamlined payments for academics who set, moderate and mark exam papers and co
 
 ---
 
-### `$ ./snake --eat contributions`
+### <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/worm.svg?color=%2339d353&height=20" /><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/lucide/worm.svg?color=%231a7f37&height=20" /><img src="https://api.iconify.design/lucide/worm.svg?color=%2339d353&height=20" width="20" height="20" alt="" /></picture>&nbsp; `$ ./snake --eat contributions`
 
 <p align="center">
   <picture>
